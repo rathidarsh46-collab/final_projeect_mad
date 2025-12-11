@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "452233123982",
+    "project_id": "tropicaguide-travelplanner",
+    "storage_bucket": "tropicaguide-travelplanner.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:452233123982:android:7e405867ebc5a6de31d1df",
+        "android_client_info": {
+          "package_name": "com.example.tropica_guide"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDPp2olBs7A98G7W7-nUZ5SNeimAN_aiZc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+         .    "other_platform_oauth_client": [
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
